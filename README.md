@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Hi, I'm Angelo 
 
-<!--
-**angelo-3322/angelo-3322** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Junior Software Developer  
+📍 Costa Rica  
 
-Here are some ideas to get you started:
+## 🚀 About Me
+I am a Computer Systems Engineering graduate passionate about building software solutions and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Java, C#, Python
+- SQL Server, MySQL
+- JavaScript
+- Git & GitHub
+
+## 📌 Projects
+- Tourism Management System
+- Video Game Store
+- Veterinary Management System
+
+## 📫 Contact
+📧 angelo3322as@gmail.com
